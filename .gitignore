@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+
+# Build
+build/
+dist/
+*.so
+
+# Cache
+cache/
+.cache/
+*.log
+
+# Models (大文件不入库)
+models/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Repo-specific
+bench-results/
+
+# exllamav3 mistral 文件触发 GitHub secret scanning 误报(Mistral AI API Key 格式匹配)
+# 这些文件对本项目无用(我们跑 DeepSeek-V4.1-Flash 不用 mistral 架构), 排除跟踪
+plugin/exllamav3/exllamav3/architecture/mistral3.py
+plugin/exllamav3/exllamav3/architecture/mistral4.py

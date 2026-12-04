@@ -1,0 +1,4 @@
+Metadata-Version: 2.1
+Name: vllm-exl3
+Version: 0.5.0
+Summary: EXL3 (ExLlamaV3 trellis/MCG) quantization plugin for vLLM fork runtimes

@@ -1,0 +1,2 @@
+[vllm.general_plugins]
+vllm_exl3 = vllm_exl3.bf16_madv_compat:register
